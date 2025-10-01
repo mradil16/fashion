@@ -1,0 +1,5 @@
+{
+  "name": "Men's Fashion AI",
+  "description": "An application to randomly generate prompts and draw ultra 4k images for men's fashion photography using AI, based on professional photography guidelines.",
+  "requestFramePermissions": []
+}
